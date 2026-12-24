@@ -60,6 +60,7 @@ Machine learning algorithms and risk prediction frameworks validated for clinica
 
 ### Disease Progression Modeling
 
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Zero-PHI clinical risk scoring and reference platform implementing 60 browser-private calculators (AHA PREVENT 2024, CKD-EPI 2021 eGFR & KFRE, FIB-4/FLI, REACH-B/mPAGE-B) callable via zero-auth Read-Only Remote MCP alongside 52 health quizzes and public methodology centers.
 - [Progression-Modeling-Kit](https://github.com/ohdsi-studies) — Analytics framework designed to model disease trajectories and treatment pathways over time across longitudinal patient cohorts.
 
 ## Related Awesome Lists
